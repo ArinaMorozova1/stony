@@ -1,0 +1,7 @@
+seed = "question company quiz sweet burden sing tattoo there radar roast demise earn mansion melody across fruit canyon fan flavor palace depth uncover canal hole"
+token_address = "EQCRyx0kmadq2UcZu7GP6hH9tYtqWC4R5HTk6uKloainuqoB"
+# количество тонов для отправки на покупку
+amount = 5
+percent = 20000
+# ожидание после отправки транзакции на покупку в секундах, чтобы транзакция успела завершиться
+sleeptime = 150

@@ -1,0 +1,6 @@
+stonfi==0.10
+toml
+pytoniq
+requests
+async_lru
+beautifulsoup4
